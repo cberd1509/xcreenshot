@@ -178,8 +178,10 @@
       'flex shrink-0 items-center justify-center rounded-full font-semibold',
       small ? 'size-5 bg-border text-[11px] text-foreground' : 'size-[22px] bg-muted text-xs',
     ]}
-    aria-hidden="true">{n}</span
+    aria-hidden="true"
   >
+    {n}
+  </span>
 {/snippet}
 
 <main
@@ -303,9 +305,9 @@
           {@render number(2, true)}
           <span>
             Turn off
-            <b class="font-semibold text-foreground"
-              >Use the Print screen key to open screen capture</b
-            >.
+            <b class="font-semibold text-foreground">
+              Use the Print screen key to open screen capture
+            </b>.
           </span>
         </li>
         <li class="flex items-start gap-3">

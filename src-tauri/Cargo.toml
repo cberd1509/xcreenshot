@@ -5,7 +5,7 @@ authors = ["cberd1509"]
 license = "MIT"
 repository = "https://github.com/cberd1509/xcreenshot"
 edition = "2024"
-rust-version = "1.90"
+rust-version = "1.92"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
@@ -26,7 +26,7 @@ open = "5.4.5"
 png = "0.18"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-tauri = { version = "2.12.5", features = ["tray-icon"] }
+tauri = { version = "2.13", features = ["tray-icon"] }
 tauri-plugin-dialog = "2"
 tauri-plugin-global-shortcut = "2"
 tauri-plugin-log = "2"
@@ -59,4 +59,4 @@ windows = { version = "0.62", features = ["ApplicationModel_DataTransfer", "Foun
 windows-collections = "0.3"
 
 [dev-dependencies]
-tauri = { version = "2.12.5", features = ["test"] }
+tauri = { version = "2.13", features = ["test"] }

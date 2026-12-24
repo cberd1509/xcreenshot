@@ -22,17 +22,21 @@
 
 <div class={BAR} role="status" onpointerdown={(e) => e.stopPropagation()}>
   <ZapIcon class="size-4 text-zinc-50" aria-hidden="true" />
-  <span
-    ><b class="font-semibold text-zinc-50">Just copying?</b> Quick copy copies as soon as you drag.</span
-  >
+  <span>
+    <b class="font-semibold text-zinc-50">Just copying?</b> Quick copy copies as soon as you drag.
+  </span>
   <button
     type="button"
     class="{BUTTON} bg-zinc-50 px-3 font-semibold text-zinc-950 hover:bg-zinc-200"
-    onclick={turnOn}>Turn on</button
+    onclick={turnOn}
   >
+    Turn on
+  </button>
   <button
     type="button"
     class="{BUTTON} px-2.5 font-medium text-zinc-300 hover:bg-zinc-800 hover:text-zinc-50"
-    onclick={notNow}>Not now</button
+    onclick={notNow}
   >
+    Not now
+  </button>
 </div>

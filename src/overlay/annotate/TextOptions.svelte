@@ -34,8 +34,10 @@
         {...props}
         value={size}
         aria-label={LABELS[size as TextSize]}
-        class="{BUTTON} text-xs font-semibold">{size}</ToggleGroup.Item
+        class="{BUTTON} text-xs font-semibold"
       >
+        {size}
+      </ToggleGroup.Item>
     {/snippet}
     <Tip label={LABELS[size as TextSize]} trigger={item} />
   {/each}

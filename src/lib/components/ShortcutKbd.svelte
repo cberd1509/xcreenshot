@@ -12,7 +12,9 @@
       class={cn(
         'rounded-[5px] border bg-muted px-[7px] py-0.5 font-kbd text-[13px] font-medium text-foreground',
         className,
-      )}>{key}</kbd
+      )}
     >
+      {key}
+    </kbd>
   {/each}
 </span>
