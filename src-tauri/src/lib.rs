@@ -201,8 +201,7 @@ fn build_tray(app: &AppHandle, capture_accelerator: &str) -> tauri::Result<()> {
 
 fn build_tray_icon(app: &AppHandle, capture_accelerator: &str) -> tauri::Result<()> {
     TrayIconBuilder::with_id("main")
-        .icon(tray_icon())
-        .icon_as_template(cfg!(target_os = "macos"))
+        .icon_templated(tray_icon())
         .tooltip("xcreenshot")
         .menu(&tray_menu(app, capture_accelerator, None)?)
         .show_menu_on_left_click(true)
