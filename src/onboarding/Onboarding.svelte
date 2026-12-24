@@ -303,10 +303,11 @@
         </li>
         <li class="flex items-start gap-3">
           {@render number(2, true)}
-          <!-- prettier-ignore -->
           <span>
             Turn off
-            <b class="font-semibold text-foreground">Use the Print screen key to open screen capture</b>.
+            <b class="font-semibold text-foreground">
+              Use the Print screen key to open screen capture
+            </b>.
           </span>
         </li>
         <li class="flex items-start gap-3">
